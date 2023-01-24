@@ -9,6 +9,8 @@ Vyos1 & Vyos2:
 
 V1:
 
+***Not all of this was used, this is just for reference***
+
 Setting hostname:
 * Configure
 * Set system host-name "vyos1-samg"
