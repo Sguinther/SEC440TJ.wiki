@@ -87,3 +87,6 @@ Config:
 * Specify IP
 *Specify priority of protocol
 
+
+Break into centos7:
+* https://www.tecmint.com/reset-forgotten-root-password-in-centos-7-rhel-7/ 
