@@ -92,6 +92,7 @@ Web01:
 
 ![image](https://user-images.githubusercontent.com/65420134/215656651-3c2f349c-796e-4385-be8e-13f7bc800a6c.png)
 
+![image](https://user-images.githubusercontent.com/65420134/215658292-81b3beab-9edb-4fb3-9c5d-a27c66755ae2.png)
 
 
 VRRP:
