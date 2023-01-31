@@ -102,6 +102,8 @@ Web01:
 
 ![image](https://user-images.githubusercontent.com/65420134/215658292-81b3beab-9edb-4fb3-9c5d-a27c66755ae2.png)
 
+tried this: https://www.digitalocean.com/community/tutorials/how-to-set-up-multi-factor-authentication-for-ssh-on-centos-7
+
 
 VRRP:
 
