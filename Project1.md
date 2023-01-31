@@ -64,6 +64,7 @@ NAT and DNS forwarding:
 Port Forwarding:
 * set nat destination rule 10 description http->web01
 * set nat destination rule 10 destination port 80
+* set nat description rule 10 destination address 10.0.17.114
 * set nat destination rule 10 inbount-interface eth0
 * set nat description rule 10 protocol tcp
 * set nat destination rule 10 translation address x.x.x.x
@@ -97,6 +98,11 @@ v2:
 * save
 
 Web01:
+
+![image](https://user-images.githubusercontent.com/65420134/215821376-2a491f57-1d1d-4b94-8edc-e9d0eb5bc559.png)
+
+
+***FIREWALL-CMD***
 
 ![image](https://user-images.githubusercontent.com/65420134/215656651-3c2f349c-796e-4385-be8e-13f7bc800a6c.png)
 
