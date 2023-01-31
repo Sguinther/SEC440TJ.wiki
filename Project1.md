@@ -63,14 +63,26 @@ Port Forwarding:
 * commit
 * save
 
-
+v1:
 Assignments:
 * eth0 - LAN: 10.0.5.2
 * eth1 - WAN: 10.0.17.24
 * eth3 - OPT: 10.0.6.0/24
 
-* set interfaces ethernet eth0 description 'idk
-* set interfaces ethernet eth0 address IP/MASK'
+* set interfaces ethernet eth0 description 'lan'
+* set interfaces ethernet eth1 description 'wan'
+* set interfaces ethernet eth0 address 10.0.5.2
+* set interfaces ethernet eth1 address 10.0.17.24
+* set protocols static route 0.0.0.0/0 next-hop 10.0.17.2
+* set system name-server 10.0.17.2
+* commit
+* save
+
+v2:
+* set interfaces ethernet eth0 description 'lan'
+* set interfaces ethernet eth1 description 'wan'
+* set interfaces ethernet eth1 address 10.0.17.84/24
+* set interfaces ethernet eth0 address 10.0.5.3/24
 * set protocols static route 0.0.0.0/0 next-hop 10.0.17.2
 * set system name-server 10.0.17.2
 * commit
@@ -85,6 +97,7 @@ VRRP:
 * Needs: virtualized router is created with same IP and MAC address as original router, hosts use ARP to resolve the MAC address that is associated w the virtual router as well as original router. 
 * Either router will pick up the slack using a Redundancy Protocol: VRRPv3
 
+Docs: https://docs.vyos.io/en/equuleus/configuration/highavailability/index.html 
 
 VRRP Flow:
 * Elects a main router
@@ -94,6 +107,10 @@ Config:
 * Specify IP
 *Specify priority of protocol
 
+
+
+
+![image](https://user-images.githubusercontent.com/65420134/215654135-d80ad0be-5eea-4779-abff-722b8d652e39.png)
 
 Break into centos7:
 * https://www.tecmint.com/reset-forgotten-root-password-in-centos-7-rhel-7/ 
