@@ -8,6 +8,11 @@ Gateway & DNS: 10.0.17.2
 ![image](https://user-images.githubusercontent.com/65420134/215658454-151b7925-79d1-4abf-8b9e-1ad9b178e9ed.png)
 
 
+xubuntu-lan:
+
+![image](https://user-images.githubusercontent.com/65420134/215658576-b353b0eb-3477-4ecb-a569-2dc853f4561f.png)
+
+
 Vyos1 & Vyos2:
 
 V1:
