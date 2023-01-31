@@ -19,7 +19,7 @@ V1:
 
 ESSENTIALLY:
 
-* give router ips/upstreams, port forward port 80 on lan web server, port 22 as well, NAT from lan to wan to hide IPs, two routers set up same way, set up VRRP to make them redundant
+* give router ips/upstreams, port forward port 80 on lan web server, port 22 as well, NAT from lan to wan to hide IPs, two routers set up same way, set up VRRP to make them redundant. also dns forwarding
 
 
 ***Not all of this was used, this is just for reference***
