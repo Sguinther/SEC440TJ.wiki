@@ -5,6 +5,9 @@ Xubuntu Wan:
 IP: 10.0.17.54/24
 Gateway & DNS: 10.0.17.2
 
+![image](https://user-images.githubusercontent.com/65420134/215658454-151b7925-79d1-4abf-8b9e-1ad9b178e9ed.png)
+
+
 Vyos1 & Vyos2:
 
 V1:
