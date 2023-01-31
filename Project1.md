@@ -127,9 +127,10 @@ Config:
 * Specify IP
 *Specify priority of protocol
 
-* set high-availability vrrp group Foo vrid 10
-* set high-availability vrrp group Foo interface eth0
-* set high-availability vrrp group Foo virtual-address 192.0.2.1/24
+* set high-availability vrrp group Foo vrid 164
+* set high-availability vrrp group Foo interface eth1
+* set high-availability vrrp group Foo virtual-address 10.0.17.114/24
+* set high-availability vrrp group Foo priority 200
 
 ![image](https://user-images.githubusercontent.com/65420134/215659978-8a21ed8f-c1ac-49f0-bda3-ba53d6240b40.png)
 
