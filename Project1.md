@@ -108,6 +108,7 @@ v2:
 
 
 ***FIREWALL-CMD***
+![image](https://user-images.githubusercontent.com/65420134/217113519-07b0d312-b39c-4354-95d8-8a10f74642a1.png)
 
 ![image](https://user-images.githubusercontent.com/65420134/215656651-3c2f349c-796e-4385-be8e-13f7bc800a6c.png)
 
