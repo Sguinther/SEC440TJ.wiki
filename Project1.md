@@ -14,6 +14,8 @@ Gateway & DNS: 10.0.17.2
 
 
 ![image](https://user-images.githubusercontent.com/65420134/217112282-36319f17-d42b-4bac-9c52-fae72f126bc4.png)
+![image](https://user-images.githubusercontent.com/65420134/217112786-188ff8e0-c2ed-4aea-b7a9-70c0d51a5dbd.png)
+
 
 
 ***Vyos1 & Vyos2:***
