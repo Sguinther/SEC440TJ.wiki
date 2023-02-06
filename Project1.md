@@ -1,20 +1,22 @@
 DOCUMENTATION:
 
-Xubuntu Wan:
+***Xubuntu Wan:***
 
 IP: 10.0.17.54/24
 Gateway & DNS: 10.0.17.2
 
 ![image](https://user-images.githubusercontent.com/65420134/217112515-488697ae-ac37-40df-be4f-f56c87a86c4a.png)
+![image](https://user-images.githubusercontent.com/65420134/217112599-36042871-e424-4d07-b6e0-0ef3bef528ad.png)
 
 
-xubuntu-lan:
+
+***xubuntu-lan:***
 
 
 ![image](https://user-images.githubusercontent.com/65420134/217112282-36319f17-d42b-4bac-9c52-fae72f126bc4.png)
 
 
-Vyos1 & Vyos2:
+***Vyos1 & Vyos2:***
 
 V1:
 
@@ -98,7 +100,7 @@ v2:
 * commit
 * save
 
-Web01:
+***Web01:***
 
 ![image](https://user-images.githubusercontent.com/65420134/215821376-2a491f57-1d1d-4b94-8edc-e9d0eb5bc559.png)
 
@@ -112,7 +114,7 @@ Web01:
 tried this: https://www.digitalocean.com/community/tutorials/how-to-set-up-multi-factor-authentication-for-ssh-on-centos-7
 
 
-VRRP:
+***VRRP:***
 
 * FHRP - first hop redundancy protocol - mechanisms that provide alternate default gateways in switched networks where two or more routers are connected to the same VLANS
 * Needs: virtualized router is created with same IP and MAC address as original router, hosts use ARP to resolve the MAC address that is associated w the virtual router as well as original router. 
@@ -136,5 +138,5 @@ Config:
 ![image](https://user-images.githubusercontent.com/65420134/215659978-8a21ed8f-c1ac-49f0-bda3-ba53d6240b40.png)
 
 
-Break into centos7:
+***Break into centos7:***
 * https://www.tecmint.com/reset-forgotten-root-password-in-centos-7-rhel-7/ 
