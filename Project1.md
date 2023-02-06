@@ -5,7 +5,7 @@ Xubuntu Wan:
 IP: 10.0.17.54/24
 Gateway & DNS: 10.0.17.2
 
-![image](https://user-images.githubusercontent.com/65420134/217111924-4ab36a59-4ae9-4bfc-8d76-ec41f22b3dff.png)
+![image](https://user-images.githubusercontent.com/65420134/217112515-488697ae-ac37-40df-be4f-f56c87a86c4a.png)
 
 
 xubuntu-lan:
