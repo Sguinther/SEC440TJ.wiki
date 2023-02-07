@@ -39,6 +39,10 @@ Requirements:
     - commit
     - save
 - vrrp is needed for opt interfaces
+    - set high availability vrrp group opt1 vrid 101
+    - set high-availability vrrp group opt1 interface eth2
+    - set high-availability vrrp group opt1 virtual-address 10.0.6.1/24
+    - set high-availability vrrp group opt1 priority 101 (102 on vyos2)
 - Keepalived
 
 
