@@ -12,6 +12,7 @@ Project 2 - Proxy and Web Redundancy
 
 ***HA1***
 
+![image](https://user-images.githubusercontent.com/65420134/217129460-6cbdc0da-8e73-4934-97ba-7ad3f14ffe93.png)
 
 ***HA2:***
 
