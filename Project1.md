@@ -128,6 +128,13 @@ tried this: https://www.digitalocean.com/community/tutorials/how-to-set-up-multi
 
 Docs: https://docs.vyos.io/en/equuleus/configuration/highavailability/index.html 
 
+VRRP CONFIG vyos1:
+![image](https://user-images.githubusercontent.com/65420134/217114742-7a3a6f38-b085-4aca-b468-fe0e7cd79163.png)
+
+VRRP CONFIG vyos2:
+![image](https://user-images.githubusercontent.com/65420134/217114960-a8b34ed4-cb05-4f87-85e4-b35db3e2ceb1.png)
+
+
 VRRP Flow:
 * Elects a main router
 * Secondary router gets virtual ip and mac of the master switch 
