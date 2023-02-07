@@ -15,6 +15,9 @@ Requirements:
     - eth2 on VYOS1 = 10.0.6.2
     - eth2 on VYOS2 = 10.0.6.3
     - vrrp OPT = 10.0.6.1
+
+***DO THIS ON BOTH VYOS MACHINES***
+
 - Port Forwarding
     - set nat destination rule 12 description http-> HAip -> web01
     - set nat destination rule 12 destination port 8080
