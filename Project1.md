@@ -51,7 +51,7 @@ Set:
 * Set firewall name
 
 Zone:
-* set zone-policy zone DMZ interface "eth1"
+* set zone-policy zone "zone name" interface "eth1"
 * set zone-policy zone DMZ from LAN firewall name LAN-TO-DMZ
 * set zone-policy zone LAN from DMZ firewall name DMZ-to-LAN
 
@@ -60,8 +60,8 @@ NAT and DNS forwarding:
 * set nat source rule 10 outbound-interface "wan int" (eth1)
 * set nat source rule 10 source address 10.0.5.0/24 (the lan network)
 * set nat source rule 10 translation address masquerade
-* set service dns forwarding listen-address x.x.x.x
-* set service dns forwarding allow-from x.x.x.x/x
+* set service dns forwarding listen-address 10.0.5.1 , 10.0.5.2 (these are dns servers)
+* set service dns forwarding allow-from 10.0.5.0/24 (lan network)
 * set service dns forwarding system
 * commit
 * save
@@ -69,10 +69,10 @@ NAT and DNS forwarding:
 Port Forwarding:
 * set nat destination rule 10 description http->web01
 * set nat destination rule 10 destination port 80
-* set nat description rule 10 destination address 10.0.17.114
-* set nat destination rule 10 inbount-interface eth0
+* set nat description rule 10 destination address 10.0.17.114(Vrrp address)
+* set nat destination rule 10 inbount-interface eth1 (WAN)
 * set nat description rule 10 protocol tcp
-* set nat destination rule 10 translation address x.x.x.x
+* set nat destination rule 10 translation address x.x.x.x (10.0.5.100 (Web01)
 * set nat destination rule 10 reanslation port 80
 * commit
 * save
@@ -93,6 +93,9 @@ Assignments:
 * save
 
 v2:
+
+same as v1 with slight differences:
+
 * set interfaces ethernet eth0 description 'lan'
 * set interfaces ethernet eth1 description 'wan'
 * set interfaces ethernet eth1 address 10.0.17.84/24
