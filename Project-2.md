@@ -2,10 +2,42 @@ Project 2 - Proxy and Web Redundancy
 
 ***PLAN***
 
-1. Proxy servers:
-- HAproxy, two of these servers on Ubuntu machines
-- Requirements: networked ubuntu machines, firewall configuration, port-forwarding rules, keepalived 
-- Also good to note that vrrp is needed for opt interfaces
+Proxy servers:
+
+HAproxy, two of these servers on Ubuntu machines, keepalived for redundancy between them.
+
+Requirements: 
+- networked ubuntu machines
+    - HA1 10.0.6.11
+    - HA2 10.0.6.12
+- Vyos interfaces:
+    - OPT network on eth2 is 10.0.6.0/24
+    - eth2 on VYOS1 = 10.0.6.2
+    - eth2 on VYOS2 = 10.0.6.3
+    - vrrp OPT = 10.0.6.1
+- Port Forwarding
+    - set nat destination rule 12 description http-> HAip -> web01
+    - set nat destination rule 12 destination port 8080
+    - set nat description rule 12 destination address 10.0.17.114(Vrrp address)
+    - set nat destination rule 12 inbount-interface eth1 (WAN)
+    - set nat description rule 12 protocol tcp
+    - set nat destination rule 12 translation address x.x.x.x (HAip (-> Web01/02))
+    - set nat destination rule 12 reanslation port 8080
+    - commit
+    - save
+- nat translation/ dns forwarding
+    - set nat source rule 20 description 'NAT FROM OPT TO WAN'
+    - set nat source rule 20 outbound-interface "wan int" (eth1)
+    - set nat source rule 20 source address 10.0.6.0/24 (the OPT network)
+    - set nat source rule 20 translation address masquerade
+    - set service dns forwarding listen-address 10.0.5.1 , 10.0.5.2 (these are dns servers) ***NEED TO CHECK THIS***
+    - set service dns forwarding allow-from 10.0.6.0/24 (OPT network)
+    - set service dns forwarding system
+    - commit
+    - save
+- vrrp is needed for opt interfaces
+- Keepalived
+
 
 2. Redundant web:
 - web01, web02 
