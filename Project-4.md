@@ -14,11 +14,11 @@ https://www.howtoforge.com/how-to-setup-mariadb-galera-cluster-on-ubuntu-20-04/
 
 First we must start with downloading mariadb and running a secure installation:
 
-1. sudo apt-get update
-2. sudo apt-get install mariadb-server -y
-3. sudo systemctl start mariadb
-4. sudo systemctl status mariadb
-5. sudo mysql_secure_installation
+1. `sudo apt-get update`
+2. `sudo apt-get install mariadb-server -y`
+3. `sudo systemctl start mariadb`
+4. `sudo systemctl status mariadb`
+5. `sudo mysql_secure_installation`
 
 Once this is installed and set up, we must set up galera clustering: 
 
@@ -30,7 +30,19 @@ Once this is installed and set up, we must set up galera clustering:
 
 ![image](https://user-images.githubusercontent.com/65420134/229226341-f84eae82-db37-4eff-993a-f17b57b2bb62.png)
 
-Do this on all database servers and reflect the wsrep_node_address to equal their respective IPs and nopde_name to their respective hostnames.
+Do this on all database servers and reflect the wsrep_node_address to equal their respective IPs and node_name to their respective hostnames.
  
+Once this is done on all machines, go to whichever one you want to start the cluster. It doesn't really matter which one since they're all essentially just rsynced masters in this deployment. Once there run these commands:
+
+`sudo galera_new_cluster
+mysql -u root -p -e "SHOW STATUS LIKE 'wsrep_cluster_size'"`
+
+These commands essentially initiate the cluster using your newly made galera.cnf file. One thing to note here that got me for a little was that your permissions for this file cannot have it world readable or writable, the config will not be used and the deployment will fail. 
+
+After running those commands on the first machine, go to the second one and simply start mariadb and run:
+
+- `mysql -u root -p -e "SHOW STATUS LIKE 'wsrep_cluster_size'"``
+
+If the deployment is successful, you will see an output like this:
 
 ![image](https://user-images.githubusercontent.com/65420134/229225340-2518035e-cd7d-4a93-824c-31010e62e922.png)
