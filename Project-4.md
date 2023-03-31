@@ -1,1 +1,34 @@
 db redundancy
+
+We must start by networking our new machines:
+
+edit the /etc/netplan 00 file and adjust it like so:
+
+![image](https://user-images.githubusercontent.com/65420134/229225409-39507440-6207-43b4-9a52-a74d41e99d08.png)
+
+Do this for both machines with respective IPs.
+
+Next we must begin our database and cluster creation:
+
+https://www.howtoforge.com/how-to-setup-mariadb-galera-cluster-on-ubuntu-20-04/
+
+First we must start with downloading mariadb and running a secure installation:
+
+1. sudo apt-get update
+2. sudo apt-get install mariadb-server -y
+3. sudo systemctl start mariadb
+4. sudo systemctl status mariadb
+5. sudo mysql_secure_installation
+
+Once this is installed and set up, we must set up galera clustering: 
+
+1. Stop all mariadb services
+2. create a galera.cnf file in /etc/mysql/conf.d/
+3. In that file, write:
+
+![image](https://user-images.githubusercontent.com/65420134/229226341-f84eae82-db37-4eff-993a-f17b57b2bb62.png)
+
+Do this on all database servers and reflect the wsrep_node_address to equal their respective IPs and nopde_name to their respective hostnames.
+ 
+
+![image](https://user-images.githubusercontent.com/65420134/229225340-2518035e-cd7d-4a93-824c-31010e62e922.png)
