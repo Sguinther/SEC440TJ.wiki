@@ -1,6 +1,6 @@
 # DB Redundancy
 
-### GENERAL FLOW
+## GENERAL FLOW
 
 1. Network DB servers, install mariadb, and configure galera
 2. Load balance cluster with a virtual ip
