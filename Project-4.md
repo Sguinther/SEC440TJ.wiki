@@ -1,4 +1,4 @@
-db redundancy
+## DB Redundancy
 
 We must start by networking our new machines:
 
@@ -21,6 +21,8 @@ First we must start with downloading mariadb and running a secure installation:
 5. sudo mysql_secure_installation
 
 Once this is installed and set up, we must set up galera clustering: 
+
+## Galera
 
 1. Stop all mariadb services
 2. create a galera.cnf file in /etc/mysql/conf.d/
