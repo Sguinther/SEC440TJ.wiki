@@ -41,7 +41,7 @@ These commands essentially initiate the cluster using your newly made galera.cnf
 
 After running those commands on the first machine, go to the second one and simply start mariadb and run:
 
-- `mysql -u root -p -e "SHOW STATUS LIKE 'wsrep_cluster_size'"``
+- `mysql -u root -p -e "SHOW STATUS LIKE 'wsrep_cluster_size'"`
 
 If the deployment is successful, you will see an output like this:
 
