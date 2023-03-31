@@ -34,14 +34,14 @@ Do this on all database servers and reflect the wsrep_node_address to equal thei
  
 Once this is done on all machines, go to whichever one you want to start the cluster. It doesn't really matter which one since they're all essentially just rsynced masters in this deployment. Once there run these commands:
 
-`sudo galera_new_cluster
-mysql -u root -p -e "SHOW STATUS LIKE 'wsrep_cluster_size'"`
+`sudo galera_new_cluster`
+`mysql -u root -p -e "SHOW STATUS LIKE 'wsrep_cluster_size'"`
 
 These commands essentially initiate the cluster using your newly made galera.cnf file. One thing to note here that got me for a little was that your permissions for this file cannot have it world readable or writable, the config will not be used and the deployment will fail. 
 
 After running those commands on the first machine, go to the second one and simply start mariadb and run:
 
-- `mysql -u root -p -e "SHOW STATUS LIKE 'wsrep_cluster_size'"`
+`mysql -u root -p -e "SHOW STATUS LIKE 'wsrep_cluster_size'"`
 
 If the deployment is successful, you will see an output like this:
 
