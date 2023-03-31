@@ -1,5 +1,11 @@
 ## DB Redundancy
 
+# GENERAL FLOW
+
+1. Network DB servers, install mariadb, and configure galera
+2. Load balance cluster with a virtual ip
+3. Install web app on web boxes that will use is virtual cluster ip 
+
 We must start by networking our new machines:
 
 edit the /etc/netplan 00 file and adjust it like so:
