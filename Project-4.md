@@ -61,16 +61,14 @@ If the deployment is successful, you will see an output like this:
 
 2. find /etc/keepalived/ and create a file named keepalived.conf and write to it:
 
-`vrrp_instance VI_1 {
-    state MASTER
-    interface eth0
-    virtual_router_id 51
-    priority 100
-    advert_int 1
-    virtual_ipaddress {
-        192.168.1.100
-    }
-}`
+![image](https://user-images.githubusercontent.com/65420134/229851103-c575336d-1f35-4e10-9225-6e7f3b5e63b0.png)
+
+On other boxes, set state to Backup and change the priority to be lower
+
+3. Start the service
+
+`sudo systemctl start keepalived`
+
 
 
 
