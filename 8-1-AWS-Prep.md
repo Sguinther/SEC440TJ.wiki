@@ -19,5 +19,5 @@ CLEANUP:
 ![image](https://user-images.githubusercontent.com/65420134/231288502-abde2dea-eb1e-4f14-b29e-b0407be23e0e.png)
 
 
-These steps verefied that your set up phase is complete and your SG and Key Pair are ready for future use. 
+These steps verified that your set up phase is complete and your SG and Key Pair are ready for future use. 
  
