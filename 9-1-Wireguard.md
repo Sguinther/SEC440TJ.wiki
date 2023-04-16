@@ -27,4 +27,8 @@ TASKS:
 ### wg0 Configs:
 ![image](https://user-images.githubusercontent.com/65420134/232346452-e93198a0-0c41-4208-b5c4-5b4e11f7432e.png)
 
+### Test Connectivity:
+![image](https://user-images.githubusercontent.com/65420134/232347231-8c5c4c97-acd1-4e59-a90d-817952046130.png)
+
+
 
