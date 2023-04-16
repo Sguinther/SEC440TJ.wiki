@@ -33,6 +33,10 @@ TASKS:
 ### Apache ports.conf on AWS:
 ![image](https://user-images.githubusercontent.com/65420134/232347399-2a86fe4b-dc2f-47ff-b4d4-9668818121ea.png)
 
+### Test:
+![image](https://user-images.githubusercontent.com/65420134/232347812-98b5b415-1ba8-48e2-af58-f8fb253af4be.png)
+
+
 
 
 
