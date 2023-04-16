@@ -20,3 +20,7 @@ TASKS:
 ### Security group:
 ![image](https://user-images.githubusercontent.com/65420134/232346341-7ffaa4bf-c45c-4c8a-9d10-008daa4da8bf.png)
 
+### wg0 Configs:
+![image](https://user-images.githubusercontent.com/65420134/232346452-e93198a0-0c41-4208-b5c4-5b4e11f7432e.png)
+
+
