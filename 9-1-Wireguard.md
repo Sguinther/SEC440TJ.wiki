@@ -13,3 +13,6 @@ TASKS:
 
 ### AWS:
 ![image](https://user-images.githubusercontent.com/65420134/232345644-6aa68653-0cf3-4313-9e3f-97fab2e7b31f.png)
+
+### Setting Peers:
+![image](https://user-images.githubusercontent.com/65420134/232346282-acb1dd94-53a7-4421-8cc0-f631899b0aba.png)
