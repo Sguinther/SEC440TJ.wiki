@@ -30,5 +30,9 @@ TASKS:
 ### Test Connectivity:
 ![image](https://user-images.githubusercontent.com/65420134/232347231-8c5c4c97-acd1-4e59-a90d-817952046130.png)
 
+### Apache ports.conf on AWS:
+![image](https://user-images.githubusercontent.com/65420134/232347399-2a86fe4b-dc2f-47ff-b4d4-9668818121ea.png)
+
+
 
 
