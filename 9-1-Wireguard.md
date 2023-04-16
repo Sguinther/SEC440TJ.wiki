@@ -16,3 +16,7 @@ TASKS:
 
 ### Setting Peers:
 ![image](https://user-images.githubusercontent.com/65420134/232346282-acb1dd94-53a7-4421-8cc0-f631899b0aba.png)
+
+### Security group:
+![image](https://user-images.githubusercontent.com/65420134/232346341-7ffaa4bf-c45c-4c8a-9d10-008daa4da8bf.png)
+
