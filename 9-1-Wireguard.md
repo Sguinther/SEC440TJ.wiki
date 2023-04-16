@@ -4,3 +4,6 @@ TASKS:
 
 1. Create EC2 Ubuntu LTS instance and assign it proper subnet security group and key pair. 
 2. Download and configure Wireguard on Xubuntu-lan and and EC2 to hide connections made between these two machines.
+
+
+![image](https://user-images.githubusercontent.com/65420134/232345644-6aa68653-0cf3-4313-9e3f-97fab2e7b31f.png)
