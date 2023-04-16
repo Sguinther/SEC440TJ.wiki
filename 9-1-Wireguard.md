@@ -39,6 +39,10 @@ TASKS:
 ### Test:
 ![image](https://user-images.githubusercontent.com/65420134/232348517-47ad79e3-c610-4abe-8065-19e7fa131426.png)
 
+### Final Config:
+![image](https://user-images.githubusercontent.com/65420134/232348581-96f7d606-af89-4944-9229-4a5d260bddc4.png)
+
+
 
 
 
