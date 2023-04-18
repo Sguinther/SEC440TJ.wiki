@@ -9,6 +9,8 @@ TASKS:
 
 ## Wireguard key pairs for peer connections:
 
+https://www.digitalocean.com/community/tutorials/how-to-set-up-wireguard-on-ubuntu-20-04
+
 ### Both machines:
 On both machines, we are going to have to CD into the newly existing and generate a public key and private key. NEED TO MAKE BOTH ON BOTH MACHINES.
 
@@ -23,6 +25,8 @@ These commands will create a public and private key on each system that will be 
 
 ## Wireguard networking:
 
+https://www.wireguard.com/quickstart/
+
 With wireguard, there is some networking to be done before connections between systems can be made. The general steps are:
 
 1. Create Wireguard network interface
@@ -34,8 +38,13 @@ With wireguard, there is some networking to be done before connections between s
 4. Assign listen port to the int
 - `wg set wg0 listen-port 51900`
 
-### Xubuntu:
+Once these commands are run, you can connect to the interface with:
+- `ip link set wg0 up`
 
+To check the config you can simply type:
+- `wg`
+
+### Xubuntu:
 
 ![image](https://user-images.githubusercontent.com/65420134/232345858-726ad8c0-8ab5-4164-a452-99db02ce10d2.png)
 
@@ -43,6 +52,13 @@ With wireguard, there is some networking to be done before connections between s
 ![image](https://user-images.githubusercontent.com/65420134/232345644-6aa68653-0cf3-4313-9e3f-97fab2e7b31f.png)
 
 ### Setting Peers:
+
+Once the previous steps are done, you can set up the peer connections on this wg0 interface. This step essentially is just adding the host you want to tunnel to into your wg0 config. Here are the steps:
+
+1. Add peer to config:
+- `wg set wg0 peer <key> allowed-ips x.x.x.x/x endpoint x.x.x.x:51900`
+(its good to use hostname/dns name for AWS peer on xubuntu's config as the ip address can change)
+
 ![image](https://user-images.githubusercontent.com/65420134/232346282-acb1dd94-53a7-4421-8cc0-f631899b0aba.png)
 
 ### Security group:
