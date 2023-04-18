@@ -7,19 +7,36 @@ TASKS:
 
 `sudo apt-get install wireguard`
 
+## Wireguard key pairs for peer connections:
+
 ### Both machines:
 On both machines, we are going to have to CD into the newly existing and generate a public key and private key. NEED TO MAKE BOTH ON BOTH MACHINES.
 
 As Root:
-`cd /etc/wireguard`
-`wg genkey | sudo tee /etc/wireguard/private.key`
-`sudo cat ./private.key | wg pubkey | sudo tee ./public.key`
+- `cd /etc/wireguard`
+- `wg genkey | sudo tee /etc/wireguard/private.key`
+- `sudo cat ./private.key | wg pubkey | sudo tee ./public.key`
 
 These commands will create a public and private key on each system that will be used for Wireguard's peer connection functionality.
 
 ![image](https://user-images.githubusercontent.com/65420134/232345689-b3291514-0d50-4a5e-ad66-2dbd9332df9b.png)
 
+## Wireguard networking:
+
+With wireguard, there is some networking to be done before connections between systems can be made. The general steps are:
+
+1. Create Wireguard network interface
+- `ip link add dev wg0 type wireguard`
+2. Assign ip address to this new interface
+- `ip address add dev wg0 x.x.x.x/24`
+3. Assign a private key to the int
+- `wg set wg0 private-key <private key path>`
+4. Assign listen port to the int
+- `wg set wg0 listen-port 51900`
+
 ### Xubuntu:
+
+
 ![image](https://user-images.githubusercontent.com/65420134/232345858-726ad8c0-8ab5-4164-a452-99db02ce10d2.png)
 
 ### AWS:
