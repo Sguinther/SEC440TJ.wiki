@@ -2,10 +2,21 @@
 
 TASKS:
 
-1. Create EC2 Ubuntu LTS instance and assign it proper subnet security group and key pair. 
+1. Create EC2 Ubuntu LTS instance (free tier HVM) and assign it proper subnet security group and key pair. 
 2. Download and configure Wireguard on Xubuntu-lan and and EC2 to hide connections made between these two machines.
 
+`sudo apt-get install wireguard`
+
 ### Both machines:
+On both machines, we are going to have to CD into the newly existing and generate a public key and private key. NEED TO MAKE BOTH ON BOTH MACHINES.
+
+As Root:
+`cd /etc/wireguard`
+`wg genkey | sudo tee /etc/wireguard/private.key`
+`sudo cat ./private.key | wg pubkey | sudo tee ./public.key`
+
+These commands will create a public and private key on each system that will be used for Wireguard's peer connection functionality.
+
 ![image](https://user-images.githubusercontent.com/65420134/232345689-b3291514-0d50-4a5e-ad66-2dbd9332df9b.png)
 
 ### Xubuntu:
