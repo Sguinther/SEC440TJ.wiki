@@ -87,11 +87,41 @@ On your xubuntu machine it is good to add the `PersistentKeepAlive = 25` line be
 ### Test Connectivity:
 ![image](https://user-images.githubusercontent.com/65420134/232347231-8c5c4c97-acd1-4e59-a90d-817952046130.png)
 
+## Apache
+
+We will also configure apache to see how web traffic can be tunneled for secure web conections.
+
+- `sudo apt-get install apache2`
+
+Change the port to 8080:
+- `sudo nano /etc/apache2/ports.conf`
+
+Restart apache and both wireguard configs:
+- `sudo systemctl restart apache2`
+- `wg-quick down wg0`
+- `wg-quick up wg0`
+
+Now if you curl the web server from xubuntu it should work. 
+
 ### Apache ports.conf on AWS:
 ![image](https://user-images.githubusercontent.com/65420134/232347399-2a86fe4b-dc2f-47ff-b4d4-9668818121ea.png)
 
 ### Test:
 ![image](https://user-images.githubusercontent.com/65420134/232347812-98b5b415-1ba8-48e2-af58-f8fb253af4be.png)
+
+## Forwarding
+
+If you want to forward connections on networks to access other resources through your vpn connection you can do  the following:
+
+1. Add ip of forwarded network to your config file
+- Add new ip  to AllowedIPs line like `AllowedIPs = x.x.x.x/x, x.x.x.x/x`
+2. Add forwarding rules to config files in the interfaces section:
+- AWS: `PostUp = iptables -A FORWARD -i %i -j ACCEPT; iptables -A FORWARD -o %i -j ACCEPT; iptables -t nat -A POSTROUTING -o eth0 -j MASQUERADE 
+PostDown = iptables -D FORWARD -i %i -j ACCEPT; iptables -D FORWARD -o %i -j ACCEPT; iptables -t nat -D POSTROUTING -o eth0 -j MASQUERADE` 
+- Xubuntu: `PostUp = iptables -A FORWARD -i %i -j ACCEPT; iptables -A FORWARD -o %i -j ACCEPT; iptables -t nat -A POSTROUTING -o ens160 -j MASQUERADE 
+PostDown = iptables -D FORWARD -i %i -j ACCEPT; iptables -D FORWARD -o %i -j ACCEPT; iptables -t nat -D POSTROUTING -o ens160 -j MASQUERADE `
+
+These lines allow forwarding and you  should be able to access your 10.0.5.0/24 network from AWS.
 
 ### Test:
 ![image](https://user-images.githubusercontent.com/65420134/232348517-47ad79e3-c610-4abe-8065-19e7fa131426.png)
