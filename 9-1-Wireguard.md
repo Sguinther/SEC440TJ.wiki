@@ -62,11 +62,24 @@ Once the previous steps are done, you can set up the peer connections on this wg
 ![image](https://user-images.githubusercontent.com/65420134/232346282-acb1dd94-53a7-4421-8cc0-f631899b0aba.png)
 
 ### Security group:
+
+You must also make sure that your security group reflects the connections that will be made to your peer. Add the proper rules like so:
+
 ![image](https://user-images.githubusercontent.com/65420134/232346341-7ffaa4bf-c45c-4c8a-9d10-008daa4da8bf.png)
 
 ### Saving configs:
-![image](https://user-images.githubusercontent.com/65420134/232346474-365d0754-f601-4230-8be3-6f1cab9f4690.png)
 
+To save your configurations for faster and easier future use, run this command:
+- `wg showconf wg0 | sudo tee ./wg0.conf` 
+
+For some reason the address doesn't save in the conf so you have to go in and manually enter it again. This caught me lacking:
+
+Add this line below you private key line in the config file wg0.conf:
+-`Address = x.x.x.x`
+
+On your xubuntu machine it is good to add the `PersistentKeepAlive = 25` line below the endpoint line in order to ensure connection stays active. 
+
+![image](https://user-images.githubusercontent.com/65420134/232346474-365d0754-f601-4230-8be3-6f1cab9f4690.png)
 
 ### wg0 Configs:
 ![image](https://user-images.githubusercontent.com/65420134/232346452-e93198a0-0c41-4208-b5c4-5b4e11f7432e.png)
