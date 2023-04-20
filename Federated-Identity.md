@@ -16,5 +16,9 @@ App: [app.py](https://github.com/Sguinther/SEC440TJ/blob/main/app.py)
 ![image](https://user-images.githubusercontent.com/65420134/233244872-da0e191a-b637-4b34-83ab-10f202103a59.png)
 
 
+302 POST session network transaction:
+![image](https://user-images.githubusercontent.com/65420134/233248224-21795cff-76b6-4a62-9eee-466e188fae18.png)
+Literally plaintext. 
+
 
 
