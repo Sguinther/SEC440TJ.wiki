@@ -23,4 +23,8 @@ Literally plaintext.
 
 ![image](https://user-images.githubusercontent.com/65420134/234329703-b8a6ba63-e8e6-49d1-8c3e-bd8264df98d1.png)
 
+![image](https://user-images.githubusercontent.com/65420134/234335858-dd95b84a-bc17-44bc-9b4b-7c553bcac45b.png)
+creds.json has the sensitive info removed
+
+
 
