@@ -21,4 +21,6 @@ App: [app.py](https://github.com/Sguinther/SEC440TJ/blob/main/app.py)
 Literally plaintext. 
 
 
+![image](https://user-images.githubusercontent.com/65420134/234329703-b8a6ba63-e8e6-49d1-8c3e-bd8264df98d1.png)
+
 
