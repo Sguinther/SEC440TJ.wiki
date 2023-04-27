@@ -13,6 +13,7 @@ Download sample code from lab and make a few changes:
 App: [app.py](https://github.com/Sguinther/SEC440TJ/blob/main/app.py)
 
 
+From here going to ip:5000 will yield your site like so:
 ![image](https://user-images.githubusercontent.com/65420134/233244872-da0e191a-b637-4b34-83ab-10f202103a59.png)
 
 
