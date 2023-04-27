@@ -27,4 +27,9 @@ Literally plaintext.
 creds.json has the sensitive info removed
 
 
+AWS:
+![image](https://user-images.githubusercontent.com/65420134/234741447-19abbecc-5e83-4064-9cb5-2f4197e72a77.png)
+
+
+
 
